@@ -1,0 +1,89 @@
+{
+  "version": "1.0.0",
+  "exportedAt": "2026-03-25T15:15:22.913Z",
+  "profile": {
+    "title": "Mostafa Saeed",
+    "subtitle": "Data analyst ",
+    "currentWork": "back-office agent at E& Global Service ",
+    "currentLearn": "Excel _ SQL _ Power BI (Data analytics Track)",
+    "collaborateOn": "",
+    "helpWith": "",
+    "ama": "",
+    "contact": "mmmsaid819@gmail.com",
+    "funFact": "",
+    "visitorsBadge": false,
+    "badgeStyle": "flat",
+    "badgeColor": "0e75b6",
+    "badgeLabel": "Profile views",
+    "githubProfileTrophy": false,
+    "githubStats": false,
+    "githubStatsOptions": {
+      "theme": "",
+      "titleColor": "",
+      "textColor": "",
+      "bgColor": "",
+      "hideBorder": false,
+      "cacheSeconds": null,
+      "locale": "en"
+    },
+    "topLanguages": false,
+    "topLanguagesOptions": {
+      "theme": "",
+      "titleColor": "",
+      "textColor": "",
+      "bgColor": "",
+      "hideBorder": false,
+      "cacheSeconds": null,
+      "locale": "en"
+    },
+    "streakStats": false,
+    "streakStatsOptions": {
+      "theme": ""
+    },
+    "devDynamicBlogs": false,
+    "mediumDynamicBlogs": false,
+    "rssDynamicBlogs": false
+  },
+  "links": {
+    "currentWork": "",
+    "collaborateOn": "",
+    "helpWith": "",
+    "portfolio": "https://github.com/Mostafa-saeed1/Mostafa-saeed1.github.io",
+    "blog": "",
+    "resume": "https://drive.google.com/file/d/1sbbs7YNv88FRxnxkfV3HE-Tg9d2p6lfp/view?usp=sharing"
+  },
+  "social": {
+    "github": "Mostafa-saeed1",
+    "dev": "",
+    "linkedin": "mostafa-saeed-a80054287",
+    "codepen": "",
+    "stackoverflow": "",
+    "kaggle": "",
+    "codesandbox": "",
+    "fb": "",
+    "instagram": "",
+    "twitter": "",
+    "dribbble": "",
+    "behance": "",
+    "medium": "",
+    "youtube": "",
+    "codechef": "",
+    "hackerrank": "",
+    "codeforces": "",
+    "leetcode": "",
+    "topcoder": "",
+    "hackerearth": "",
+    "geeks_for_geeks": "",
+    "discord": "",
+    "rssurl": "",
+    "twitterBadge": false
+  },
+  "support": {
+    "buyMeACoffee": ""
+  },
+  "skills": [
+    "mysql",
+    "rails",
+    "ruby"
+  ]
+}
